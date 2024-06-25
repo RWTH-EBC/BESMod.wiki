@@ -1,0 +1,1 @@
+For naming guidelines, we refer to: https://github.com/RWTH-EBC/AixLib/wiki/Namespaces
